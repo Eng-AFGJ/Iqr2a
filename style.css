@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; direction: rtl; text-align: right; margin: 20px; background: #f9f9f9; }
+header, footer { background: #333; color: white; padding: 10px; text-align: center; }
+nav a { margin: 0 10px; text-decoration: none; color: #333; }
+.book { margin: 20px 0; }
+.book img { width: 100px; display: block; }
